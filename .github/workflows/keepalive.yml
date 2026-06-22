@@ -12,7 +12,7 @@ jobs:
       - name: Ping app
         run: |
           STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
-            https://utilization-dashboard-comedic-eland-rg.cfapps.us10-001.hana.ondemand.com/ \
+            https://utilization-dashboard.cfapps.us10-001.hana.ondemand.com/ \
             --max-time 15)
           echo "HTTP status: $STATUS"
           if [ "$STATUS" != "200" ]; then
